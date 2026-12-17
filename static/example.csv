@@ -1,0 +1,5 @@
+make,age,mileage,asking_price,drivetrain,fuel_type,transmission,engine_l,mpg,turbo,hybrid_engine,accident,one_owner,personal_use,seller_rating,reviews,exterior,interior
+Toyota,5,60000,24500,FWD,Gasoline,Automatic,2.5,29,No,No,No,Yes,Yes,4.5,50,Gray/Silver,Black
+Toyota,5,90000,19900,FWD,Gasoline,Automatic,2.5,29,No,No,No,Yes,Yes,4.5,50,Gray/Silver,Black
+Honda,4,38000,22900,FWD,Gasoline,CVT,1.5,32,Yes,No,No,Yes,Yes,4.5,50,Gray/Silver,Black
+BMW,7,78000,17500,AWD,Gasoline,Automatic,2.0,24,Yes,No,No,Yes,Yes,4.5,50,Gray/Silver,Black
